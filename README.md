@@ -1,0 +1,28 @@
+# Customer Retention & Churn Analysis
+
+## Problem Statement
+Analyze customer and subscription data to identify churn patterns, retention drivers, and customer lifetime trends for a subscription-based business.
+
+## Dataset
+Telco Customer Churn Dataset (Kaggle)
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Charts & Dashboarding
+
+## Key Insights
+- Overall churn rate is 26.54%.
+- Month-to-month customers have the highest churn.
+- Over 50% of churn occurs within the first 6 months.
+- Long-term customers show strong retention.
+
+## Recommendations
+- Promote long-term contracts with incentives.
+- Improve onboarding during the first 6 months.
+- Target high-risk customers proactively.
+- Review pricing for high monthly charge customers.
+
+## Dashboard Preview
+![Dashboard](Dashboard1.png)(Dashboard2.png)
+
