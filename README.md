@@ -31,5 +31,11 @@ Telco Customer Churn Dataset (Kaggle)
 ### Supporting View
 ![Supporting Dashboard](dashboard_1.png)
 
+## Files Included
+- Customer_Churn_Analysis.xlsx – Excel workbook with pivots and dashboard
+- dashboard_2.png – Final dashboard screenshot
+- dashboard_1.png – Supporting dashboard view
+
+
 
 
