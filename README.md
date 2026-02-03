@@ -24,5 +24,12 @@ Telco Customer Churn Dataset (Kaggle)
 - Review pricing for high monthly charge customers.
 
 ## Dashboard Preview
-![Dashboard](Dashboard1.png)(Dashboard2.png)
+
+### Final Dashboard
+![Final Dashboard](dashboard_2.png)
+
+### Supporting View
+![Supporting Dashboard](dashboard_1.png)
+
+
 
